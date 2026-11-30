@@ -1,0 +1,3165 @@
+{
+  "mode": "full",
+  "environment": {
+    "python": "3.12.10",
+    "qiskit": "1.4.2",
+    "qiskit-aer": "0.17.0",
+    "qiskit-machine-learning": "0.8.4",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.11.2"
+  },
+  "seeds": [
+    7,
+    42,
+    123,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "main_benchmark": {
+    "seeds": [
+      7,
+      42,
+      123,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "n_test": 30,
+    "per_seed": {
+      "7": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9,
+          "QSVC (no entanglement)": 0.7333333333333333,
+          "QSVC (ZZ entanglement)": 0.6666666666666666
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9571428571428572,
+          "QSVC (no entanglement)": 0.8285714285714286,
+          "QSVC (ZZ entanglement)": 0.7714285714285715
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.8093612244948806e-15,
+          "QSVC (ZZ entanglement)": 0.35857581173023584
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "42": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9666666666666667,
+          "QSVC (no entanglement)": 0.7,
+          "QSVC (ZZ entanglement)": 0.6333333333333333
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9714285714285714,
+          "QSVC (no entanglement)": 0.7285714285714285,
+          "QSVC (ZZ entanglement)": 0.7571428571428571
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 100.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 1.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 1.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.745384112678356e-15,
+          "QSVC (ZZ entanglement)": 0.40490156433032704
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "123": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9,
+          "QSVC (no entanglement)": 0.5333333333333333,
+          "QSVC (ZZ entanglement)": 0.7333333333333333
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9571428571428572,
+          "QSVC (no entanglement)": 0.8857142857142857,
+          "QSVC (ZZ entanglement)": 0.8857142857142857
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 100.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.037117157152244e-15,
+          "QSVC (ZZ entanglement)": 0.3457095917358234
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "0": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 1.0,
+          "QSVC (no entanglement)": 0.8,
+          "QSVC (ZZ entanglement)": 0.7666666666666667
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9571428571428572,
+          "QSVC (no entanglement)": 0.8857142857142857,
+          "QSVC (ZZ entanglement)": 0.8571428571428571
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 1.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.731543493523454e-15,
+          "QSVC (ZZ entanglement)": 0.3455093556973439
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "1": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9666666666666667,
+          "QSVC (no entanglement)": 0.7333333333333333,
+          "QSVC (ZZ entanglement)": 0.7
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9857142857142858,
+          "QSVC (no entanglement)": 0.8857142857142857,
+          "QSVC (ZZ entanglement)": 0.8428571428571429
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.8213951215420342e-15,
+          "QSVC (ZZ entanglement)": 0.35807623372846065
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "2": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9333333333333333,
+          "QSVC (no entanglement)": 0.8333333333333334,
+          "QSVC (ZZ entanglement)": 0.7
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9857142857142858,
+          "QSVC (no entanglement)": 0.9571428571428572,
+          "QSVC (ZZ entanglement)": 0.9
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 100.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.9875509185074905e-15,
+          "QSVC (ZZ entanglement)": 0.35015639424577144
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "3": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.8666666666666667,
+          "QSVC (no entanglement)": 0.7666666666666667,
+          "QSVC (ZZ entanglement)": 0.6333333333333333
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9,
+          "QSVC (no entanglement)": 0.8857142857142857,
+          "QSVC (ZZ entanglement)": 0.8142857142857143
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 1.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 1.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.989709009644224e-15,
+          "QSVC (ZZ entanglement)": 0.34686244211761474
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "4": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9666666666666667,
+          "QSVC (no entanglement)": 0.7666666666666667,
+          "QSVC (ZZ entanglement)": 0.7
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9571428571428572,
+          "QSVC (no entanglement)": 0.9,
+          "QSVC (ZZ entanglement)": 0.7857142857142857
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 1.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.1088950777502382e-15,
+          "QSVC (ZZ entanglement)": 0.3807681563696636
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "5": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.8666666666666667,
+          "QSVC (no entanglement)": 0.5333333333333333,
+          "QSVC (ZZ entanglement)": 0.7666666666666667
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 1.0,
+          "QSVC (no entanglement)": 0.8142857142857143,
+          "QSVC (ZZ entanglement)": 0.8428571428571429
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 100.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 10.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.7022506199294858e-15,
+          "QSVC (ZZ entanglement)": 0.38560514776228644
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      },
+      "6": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 1.0,
+          "QSVC (no entanglement)": 0.6666666666666666,
+          "QSVC (ZZ entanglement)": 0.6
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9857142857142858,
+          "QSVC (no entanglement)": 0.8714285714285714,
+          "QSVC (ZZ entanglement)": 0.7571428571428571
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 1.0,
+            "C": 100.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 1.0,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 1.0,
+            "C": 1.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.8333930141181417e-15,
+          "QSVC (ZZ entanglement)": 0.34935059682850345
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.02
+        }
+      }
+    },
+    "mean": {
+      "Classical RBF-SVM": 0.9366666666666668,
+      "QSVC (no entanglement)": 0.7066666666666668,
+      "QSVC (ZZ entanglement)": 0.69
+    },
+    "std_ddof1": {
+      "Classical RBF-SVM": 0.050796130891833144,
+      "QSVC (no entanglement)": 0.10280029783307004,
+      "QSVC (ZZ entanglement)": 0.056764621219754695
+    },
+    "paired_zz_minus_noent": {
+      "mean": -0.016666666666666684,
+      "std_ddof1": 0.12789849370245934,
+      "seeds_zz_better": 2,
+      "ties": 0,
+      "seeds_zz_worse": 8
+    }
+  },
+  "tuned_benchmark": {
+    "seeds": [
+      7,
+      42,
+      123,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "n_test": 30,
+    "per_seed": {
+      "7": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.8666666666666667,
+          "QSVC (no entanglement)": 0.8666666666666667,
+          "QSVC (ZZ entanglement)": 0.8666666666666667
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9571428571428572,
+          "QSVC (no entanglement)": 0.9285714285714286,
+          "QSVC (ZZ entanglement)": 0.9428571428571428
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 0.25,
+            "C": 100.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.25,
+            "C": 100.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.3854437650720325e-15,
+          "QSVC (ZZ entanglement)": 0.20988404566004554
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      },
+      "42": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9666666666666667,
+          "QSVC (no entanglement)": 0.9666666666666667,
+          "QSVC (ZZ entanglement)": 0.8333333333333334
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9714285714285714,
+          "QSVC (no entanglement)": 0.9714285714285714,
+          "QSVC (ZZ entanglement)": 0.9857142857142858
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 4.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.890367672042288e-15,
+          "QSVC (ZZ entanglement)": 0.15956545778608733
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.01
+        }
+      },
+      "123": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9333333333333333,
+          "QSVC (no entanglement)": 0.9,
+          "QSVC (ZZ entanglement)": 0.9
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9714285714285714,
+          "QSVC (no entanglement)": 0.9571428571428572,
+          "QSVC (ZZ entanglement)": 0.9428571428571428
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 4.0,
+            "C": 1.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.25,
+            "C": 100.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.9897242221468896e-15,
+          "QSVC (ZZ entanglement)": 0.15013515513753137
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      },
+      "0": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 1.0,
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.9666666666666667
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9714285714285714,
+          "QSVC (no entanglement)": 0.9714285714285714,
+          "QSVC (ZZ entanglement)": 0.9142857142857143
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 2.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.5,
+            "C": 1.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.0022450714249733e-15,
+          "QSVC (ZZ entanglement)": 0.13293493949741614
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      },
+      "1": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9333333333333333,
+          "QSVC (no entanglement)": 0.9666666666666667,
+          "QSVC (ZZ entanglement)": 0.8333333333333334
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9714285714285714,
+          "QSVC (no entanglement)": 0.9714285714285714,
+          "QSVC (ZZ entanglement)": 0.9857142857142858
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 2.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.5,
+            "C": 10.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.2465154974586295e-15,
+          "QSVC (ZZ entanglement)": 0.1233599430141685
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      },
+      "2": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 1.0,
+          "QSVC (no entanglement)": 0.9666666666666667,
+          "QSVC (ZZ entanglement)": 0.9666666666666667
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9857142857142858,
+          "QSVC (no entanglement)": 0.9714285714285714,
+          "QSVC (ZZ entanglement)": 0.9285714285714286
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 4.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.25,
+            "C": 100.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.0551331543259516e-15,
+          "QSVC (ZZ entanglement)": 0.16588373012069765
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      },
+      "3": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9,
+          "QSVC (no entanglement)": 0.9,
+          "QSVC (ZZ entanglement)": 0.8666666666666667
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9428571428571428,
+          "QSVC (no entanglement)": 0.9428571428571428,
+          "QSVC (ZZ entanglement)": 0.8857142857142857
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 0.5,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.5,
+            "C": 1.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.064635119538352e-15,
+          "QSVC (ZZ entanglement)": 0.12552356040720486
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      },
+      "4": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9333333333333333,
+          "QSVC (no entanglement)": 0.9,
+          "QSVC (ZZ entanglement)": 0.9333333333333333
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9714285714285714,
+          "QSVC (no entanglement)": 0.9285714285714286,
+          "QSVC (ZZ entanglement)": 0.9428571428571428
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 4.0,
+            "C": 1.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 10.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.25,
+            "C": 100.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 1.9337532914548805e-15,
+          "QSVC (ZZ entanglement)": 0.1622291084039831
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      },
+      "5": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 0.9,
+          "QSVC (no entanglement)": 0.9,
+          "QSVC (ZZ entanglement)": 0.9666666666666667
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9857142857142858,
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.9571428571428572
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 0.5,
+            "C": 100.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.25,
+            "C": 100.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.335367613303723e-15,
+          "QSVC (ZZ entanglement)": 0.15101199315749855
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      },
+      "6": {
+        "test_accuracy": {
+          "Classical RBF-SVM": 1.0,
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 1.0
+        },
+        "train_accuracy": {
+          "Classical RBF-SVM": 0.9714285714285714,
+          "QSVC (no entanglement)": 0.9714285714285714,
+          "QSVC (ZZ entanglement)": 0.9571428571428572
+        },
+        "selected": {
+          "Classical RBF-SVM": {
+            "bw": 4.0,
+            "C": 10.0
+          },
+          "QSVC (no entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          },
+          "QSVC (ZZ entanglement)": {
+            "bw": 0.5,
+            "C": 100.0
+          }
+        },
+        "entropy_mean": {
+          "QSVC (no entanglement)": 2.124054797934786e-15,
+          "QSVC (ZZ entanglement)": 0.11563355417219169
+        },
+        "entropy_frac_separable": {
+          "QSVC (no entanglement)": 1.0,
+          "QSVC (ZZ entanglement)": 0.0
+        }
+      }
+    },
+    "mean": {
+      "Classical RBF-SVM": 0.9433333333333334,
+      "QSVC (no entanglement)": 0.9366666666666668,
+      "QSVC (ZZ entanglement)": 0.9133333333333333
+    },
+    "std_ddof1": {
+      "Classical RBF-SVM": 0.04727121641373921,
+      "QSVC (no entanglement)": 0.04830458915396478,
+      "QSVC (ZZ entanglement)": 0.06126243889817875
+    },
+    "paired_zz_minus_noent": {
+      "mean": -0.023333333333333327,
+      "std_ddof1": 0.0648835614251397,
+      "seeds_zz_better": 2,
+      "ties": 4,
+      "seeds_zz_worse": 4
+    }
+  },
+  "lambda_sweep": {
+    "aggregate": {
+      "0.0": {
+        "test_accuracy": {
+          "mean": 0.7066666666666668,
+          "std_ddof1": 0.10280029783307004
+        },
+        "mean_entropy": {
+          "mean": 1.876659974934055e-15,
+          "std_ddof1": 1.4256486241216436e-16
+        },
+        "alignment": {
+          "mean": 0.0394545897886045,
+          "std_ddof1": 0.012853130997987523
+        },
+        "offdiag_mean": {
+          "mean": 0.4259265521073159,
+          "std_ddof1": 0.026177258899495952
+        },
+        "n_seeds": 10
+      },
+      "0.25": {
+        "test_accuracy": {
+          "mean": 0.8833333333333332,
+          "std_ddof1": 0.05270462766947298
+        },
+        "mean_entropy": {
+          "mean": 0.403139439423262,
+          "std_ddof1": 0.03666928473557237
+        },
+        "alignment": {
+          "mean": 0.18384802505983372,
+          "std_ddof1": 0.035115642441519705
+        },
+        "offdiag_mean": {
+          "mean": 0.3004397723594378,
+          "std_ddof1": 0.01629687086994225
+        },
+        "n_seeds": 10
+      },
+      "0.5": {
+        "test_accuracy": {
+          "mean": 0.8566666666666667,
+          "std_ddof1": 0.05676462121975466
+        },
+        "mean_entropy": {
+          "mean": 0.3638786986785083,
+          "std_ddof1": 0.03364976876143755
+        },
+        "alignment": {
+          "mean": 0.17360824966027605,
+          "std_ddof1": 0.04772964785924742
+        },
+        "offdiag_mean": {
+          "mean": 0.29899637432898046,
+          "std_ddof1": 0.009623907799597839
+        },
+        "n_seeds": 10
+      },
+      "1.0": {
+        "test_accuracy": {
+          "mean": 0.69,
+          "std_ddof1": 0.056764621219754695
+        },
+        "mean_entropy": {
+          "mean": 0.36255152945460306,
+          "std_ddof1": 0.020658097372544384
+        },
+        "alignment": {
+          "mean": 0.07856050295212272,
+          "std_ddof1": 0.021456127267847274
+        },
+        "offdiag_mean": {
+          "mean": 0.30654287118212503,
+          "std_ddof1": 0.010963849960507576
+        },
+        "n_seeds": 10
+      },
+      "2.0": {
+        "test_accuracy": {
+          "mean": 0.62,
+          "std_ddof1": 0.13165611772087665
+        },
+        "mean_entropy": {
+          "mean": 0.3692927593154263,
+          "std_ddof1": 0.028659221799123984
+        },
+        "alignment": {
+          "mean": 0.05617213823092593,
+          "std_ddof1": 0.016429338685714764
+        },
+        "offdiag_mean": {
+          "mean": 0.28623312241360116,
+          "std_ddof1": 0.0077798402999310935
+        },
+        "n_seeds": 10
+      }
+    },
+    "rows": [
+      {
+        "seed": 7,
+        "lam": 0.0,
+        "C": 10.0,
+        "test_accuracy": 0.7333333333333333,
+        "train_accuracy": 0.8285714285714286,
+        "mean_entropy": 1.8093612244948806e-15,
+        "offdiag_mean": 0.42843766356188623,
+        "offdiag_std": 0.2696722554618336,
+        "alignment": 0.025504740018320236,
+        "min_eigenvalue": -3.926208659271731e-15
+      },
+      {
+        "seed": 7,
+        "lam": 0.25,
+        "C": 10.0,
+        "test_accuracy": 0.9,
+        "train_accuracy": 0.8714285714285714,
+        "mean_entropy": 0.4528309591559689,
+        "offdiag_mean": 0.3172765718415556,
+        "offdiag_std": 0.24899519093950281,
+        "alignment": 0.11878672170130125,
+        "min_eigenvalue": -2.5727878640681858e-15
+      },
+      {
+        "seed": 7,
+        "lam": 0.5,
+        "C": 10.0,
+        "test_accuracy": 0.9,
+        "train_accuracy": 0.8428571428571429,
+        "mean_entropy": 0.4101888161448725,
+        "offdiag_mean": 0.28941256801877707,
+        "offdiag_std": 0.23752667994691176,
+        "alignment": 0.08326133482545557,
+        "min_eigenvalue": -2.6436935954428463e-15
+      },
+      {
+        "seed": 7,
+        "lam": 1.0,
+        "C": 10.0,
+        "test_accuracy": 0.6666666666666666,
+        "train_accuracy": 0.7714285714285715,
+        "mean_entropy": 0.35857581173023584,
+        "offdiag_mean": 0.31182041728480214,
+        "offdiag_std": 0.22878039518801446,
+        "alignment": 0.040477100657841006,
+        "min_eigenvalue": -4.045869763008606e-15
+      },
+      {
+        "seed": 7,
+        "lam": 2.0,
+        "C": 1.0,
+        "test_accuracy": 0.6666666666666666,
+        "train_accuracy": 0.6571428571428571,
+        "mean_entropy": 0.31398457441300964,
+        "offdiag_mean": 0.27719867235138723,
+        "offdiag_std": 0.21685807909553365,
+        "alignment": 0.03610504741718631,
+        "min_eigenvalue": -2.6408732486135774e-15
+      },
+      {
+        "seed": 42,
+        "lam": 0.0,
+        "C": 1.0,
+        "test_accuracy": 0.7,
+        "train_accuracy": 0.7285714285714285,
+        "mean_entropy": 1.745384112678356e-15,
+        "offdiag_mean": 0.4665871074066982,
+        "offdiag_std": 0.26627787218748356,
+        "alignment": 0.026911095645824088,
+        "min_eigenvalue": -3.84847023013311e-15
+      },
+      {
+        "seed": 42,
+        "lam": 0.25,
+        "C": 100.0,
+        "test_accuracy": 0.9,
+        "train_accuracy": 0.9428571428571428,
+        "mean_entropy": 0.4661221662092172,
+        "offdiag_mean": 0.33556411777468415,
+        "offdiag_std": 0.25583662047742556,
+        "alignment": 0.12989656326045132,
+        "min_eigenvalue": -3.704116784753423e-15
+      },
+      {
+        "seed": 42,
+        "lam": 0.5,
+        "C": 100.0,
+        "test_accuracy": 0.9,
+        "train_accuracy": 0.9,
+        "mean_entropy": 0.3762819529856622,
+        "offdiag_mean": 0.30451456704833996,
+        "offdiag_std": 0.24102692866638686,
+        "alignment": 0.09791306553335123,
+        "min_eigenvalue": -4.518146743276758e-15
+      },
+      {
+        "seed": 42,
+        "lam": 1.0,
+        "C": 1.0,
+        "test_accuracy": 0.6333333333333333,
+        "train_accuracy": 0.7571428571428571,
+        "mean_entropy": 0.40490156433032704,
+        "offdiag_mean": 0.32775686352779715,
+        "offdiag_std": 0.2365304790097109,
+        "alignment": 0.04516624402493173,
+        "min_eigenvalue": -2.684764539314823e-15
+      },
+      {
+        "seed": 42,
+        "lam": 2.0,
+        "C": 1.0,
+        "test_accuracy": 0.7,
+        "train_accuracy": 0.7571428571428571,
+        "mean_entropy": 0.413094539990686,
+        "offdiag_mean": 0.28844838152798546,
+        "offdiag_std": 0.22555140498031326,
+        "alignment": 0.05145696582891517,
+        "min_eigenvalue": -2.0212479411757095e-15
+      },
+      {
+        "seed": 123,
+        "lam": 0.0,
+        "C": 10.0,
+        "test_accuracy": 0.5333333333333333,
+        "train_accuracy": 0.8857142857142857,
+        "mean_entropy": 2.037117157152244e-15,
+        "offdiag_mean": 0.3842277193196742,
+        "offdiag_std": 0.2742653958593621,
+        "alignment": 0.04304019060510028,
+        "min_eigenvalue": -3.23317224596521e-15
+      },
+      {
+        "seed": 123,
+        "lam": 0.25,
+        "C": 100.0,
+        "test_accuracy": 0.8666666666666667,
+        "train_accuracy": 0.9714285714285714,
+        "mean_entropy": 0.3468119026685825,
+        "offdiag_mean": 0.27899557735927294,
+        "offdiag_std": 0.24603553831025027,
+        "alignment": 0.18399889646346748,
+        "min_eigenvalue": -6.339403134223118e-15
+      },
+      {
+        "seed": 123,
+        "lam": 0.5,
+        "C": 10.0,
+        "test_accuracy": 0.8333333333333334,
+        "train_accuracy": 0.9571428571428572,
+        "mean_entropy": 0.29942721474598494,
+        "offdiag_mean": 0.29897599846208067,
+        "offdiag_std": 0.24536817624270793,
+        "alignment": 0.20332257756622066,
+        "min_eigenvalue": -2.9927115237838922e-15
+      },
+      {
+        "seed": 123,
+        "lam": 1.0,
+        "C": 10.0,
+        "test_accuracy": 0.7333333333333333,
+        "train_accuracy": 0.8857142857142857,
+        "mean_entropy": 0.3457095917358234,
+        "offdiag_mean": 0.30619932419718815,
+        "offdiag_std": 0.23253235194481625,
+        "alignment": 0.08735106414111747,
+        "min_eigenvalue": -2.9628411887353933e-15
+      },
+      {
+        "seed": 123,
+        "lam": 2.0,
+        "C": 10.0,
+        "test_accuracy": 0.5,
+        "train_accuracy": 0.8285714285714286,
+        "mean_entropy": 0.3883418384230467,
+        "offdiag_mean": 0.2921115700922341,
+        "offdiag_std": 0.2203957943725319,
+        "alignment": 0.04276028369851831,
+        "min_eigenvalue": -2.384564661483998e-15
+      },
+      {
+        "seed": 0,
+        "lam": 0.0,
+        "C": 10.0,
+        "test_accuracy": 0.8,
+        "train_accuracy": 0.8857142857142857,
+        "mean_entropy": 1.731543493523454e-15,
+        "offdiag_mean": 0.3949239890995459,
+        "offdiag_std": 0.27356546153202976,
+        "alignment": 0.04359358173997208,
+        "min_eigenvalue": -3.1536180929953933e-15
+      },
+      {
+        "seed": 0,
+        "lam": 0.25,
+        "C": 100.0,
+        "test_accuracy": 0.9333333333333333,
+        "train_accuracy": 1.0,
+        "mean_entropy": 0.38201490750671774,
+        "offdiag_mean": 0.2894063430003705,
+        "offdiag_std": 0.2438050568547713,
+        "alignment": 0.23140532503506317,
+        "min_eigenvalue": -3.4625731034300512e-15
+      },
+      {
+        "seed": 0,
+        "lam": 0.5,
+        "C": 10.0,
+        "test_accuracy": 0.9333333333333333,
+        "train_accuracy": 0.9571428571428572,
+        "mean_entropy": 0.3532799653180897,
+        "offdiag_mean": 0.28764653723595573,
+        "offdiag_std": 0.23582599715597688,
+        "alignment": 0.20519966087151134,
+        "min_eigenvalue": -3.678289794639607e-15
+      },
+      {
+        "seed": 0,
+        "lam": 1.0,
+        "C": 1.0,
+        "test_accuracy": 0.7666666666666667,
+        "train_accuracy": 0.8571428571428571,
+        "mean_entropy": 0.3455093556973439,
+        "offdiag_mean": 0.303470015284362,
+        "offdiag_std": 0.22616588654685002,
+        "alignment": 0.09762895567899299,
+        "min_eigenvalue": -2.03718334276395e-15
+      },
+      {
+        "seed": 0,
+        "lam": 2.0,
+        "C": 1.0,
+        "test_accuracy": 0.6333333333333333,
+        "train_accuracy": 0.8428571428571429,
+        "mean_entropy": 0.3992685846829574,
+        "offdiag_mean": 0.2738921847688159,
+        "offdiag_std": 0.2143379797891991,
+        "alignment": 0.08424175928889809,
+        "min_eigenvalue": -4.782210370423971e-15
+      },
+      {
+        "seed": 1,
+        "lam": 0.0,
+        "C": 10.0,
+        "test_accuracy": 0.7333333333333333,
+        "train_accuracy": 0.8857142857142857,
+        "mean_entropy": 1.8213951215420342e-15,
+        "offdiag_mean": 0.43739984174867885,
+        "offdiag_std": 0.2672583975362627,
+        "alignment": 0.04655460168264813,
+        "min_eigenvalue": -4.3543072531408994e-15
+      },
+      {
+        "seed": 1,
+        "lam": 0.25,
+        "C": 100.0,
+        "test_accuracy": 0.8666666666666667,
+        "train_accuracy": 1.0,
+        "mean_entropy": 0.42241145005731895,
+        "offdiag_mean": 0.30322852343272644,
+        "offdiag_std": 0.24985948356467585,
+        "alignment": 0.1919995612554384,
+        "min_eigenvalue": -2.6209444114954743e-15
+      },
+      {
+        "seed": 1,
+        "lam": 0.5,
+        "C": 10.0,
+        "test_accuracy": 0.8,
+        "train_accuracy": 0.9857142857142858,
+        "mean_entropy": 0.3626627412702328,
+        "offdiag_mean": 0.2910906781372551,
+        "offdiag_std": 0.2373674924149496,
+        "alignment": 0.20216892288415653,
+        "min_eigenvalue": -2.444742471190611e-15
+      },
+      {
+        "seed": 1,
+        "lam": 1.0,
+        "C": 10.0,
+        "test_accuracy": 0.7,
+        "train_accuracy": 0.8428571428571429,
+        "mean_entropy": 0.35807623372846065,
+        "offdiag_mean": 0.29619954841252016,
+        "offdiag_std": 0.2294614449629858,
+        "alignment": 0.09509734559224009,
+        "min_eigenvalue": -2.056048692898369e-15
+      },
+      {
+        "seed": 1,
+        "lam": 2.0,
+        "C": 1.0,
+        "test_accuracy": 0.7666666666666667,
+        "train_accuracy": 0.7428571428571429,
+        "mean_entropy": 0.3710634490751225,
+        "offdiag_mean": 0.2845097326871937,
+        "offdiag_std": 0.2316839491549172,
+        "alignment": 0.03828380784999382,
+        "min_eigenvalue": -1.9296709574216305e-15
+      },
+      {
+        "seed": 2,
+        "lam": 0.0,
+        "C": 10.0,
+        "test_accuracy": 0.8333333333333334,
+        "train_accuracy": 0.9571428571428572,
+        "mean_entropy": 1.9875509185074905e-15,
+        "offdiag_mean": 0.44033848095188094,
+        "offdiag_std": 0.27046470431387115,
+        "alignment": 0.030661356578452474,
+        "min_eigenvalue": -4.414013523240355e-15
+      },
+      {
+        "seed": 2,
+        "lam": 0.25,
+        "C": 10.0,
+        "test_accuracy": 0.8666666666666667,
+        "train_accuracy": 0.9142857142857143,
+        "mean_entropy": 0.3659241126212359,
+        "offdiag_mean": 0.2973833376564799,
+        "offdiag_std": 0.24334797773512837,
+        "alignment": 0.18546631950092185,
+        "min_eigenvalue": -3.451146006413491e-15
+      },
+      {
+        "seed": 2,
+        "lam": 0.5,
+        "C": 10.0,
+        "test_accuracy": 0.8,
+        "train_accuracy": 0.9571428571428572,
+        "mean_entropy": 0.33443813949649615,
+        "offdiag_mean": 0.3041898268678544,
+        "offdiag_std": 0.2416554639319219,
+        "alignment": 0.19781414620915622,
+        "min_eigenvalue": -2.7930297659804377e-15
+      },
+      {
+        "seed": 2,
+        "lam": 1.0,
+        "C": 10.0,
+        "test_accuracy": 0.7,
+        "train_accuracy": 0.9,
+        "mean_entropy": 0.35015639424577144,
+        "offdiag_mean": 0.32178436732399474,
+        "offdiag_std": 0.23341740125345825,
+        "alignment": 0.08366914558661036,
+        "min_eigenvalue": -2.6310083251574338e-15
+      },
+      {
+        "seed": 2,
+        "lam": 2.0,
+        "C": 100.0,
+        "test_accuracy": 0.43333333333333335,
+        "train_accuracy": 0.7,
+        "mean_entropy": 0.36572708127718884,
+        "offdiag_mean": 0.286169554579709,
+        "offdiag_std": 0.22769332252302782,
+        "alignment": 0.04743983350520902,
+        "min_eigenvalue": -3.871067071566397e-15
+      },
+      {
+        "seed": 3,
+        "lam": 0.0,
+        "C": 100.0,
+        "test_accuracy": 0.7666666666666667,
+        "train_accuracy": 0.8857142857142857,
+        "mean_entropy": 1.989709009644224e-15,
+        "offdiag_mean": 0.43741485144576814,
+        "offdiag_std": 0.27018163887084706,
+        "alignment": 0.04443758437073607,
+        "min_eigenvalue": -4.451902492987602e-15
+      },
+      {
+        "seed": 3,
+        "lam": 0.25,
+        "C": 10.0,
+        "test_accuracy": 0.9,
+        "train_accuracy": 0.9571428571428572,
+        "mean_entropy": 0.39840725908405566,
+        "offdiag_mean": 0.2943519075044514,
+        "offdiag_std": 0.2447334621378008,
+        "alignment": 0.18345946927268264,
+        "min_eigenvalue": -3.2696079507368756e-15
+      },
+      {
+        "seed": 3,
+        "lam": 0.5,
+        "C": 1.0,
+        "test_accuracy": 0.7666666666666667,
+        "train_accuracy": 0.9142857142857143,
+        "mean_entropy": 0.3625635178375741,
+        "offdiag_mean": 0.30472454556701495,
+        "offdiag_std": 0.23546620503349297,
+        "alignment": 0.1977144319573967,
+        "min_eigenvalue": -2.729232687447245e-15
+      },
+      {
+        "seed": 3,
+        "lam": 1.0,
+        "C": 1.0,
+        "test_accuracy": 0.6333333333333333,
+        "train_accuracy": 0.8142857142857143,
+        "mean_entropy": 0.34686244211761474,
+        "offdiag_mean": 0.2995531574063399,
+        "offdiag_std": 0.23344198396469104,
+        "alignment": 0.061161868889899995,
+        "min_eigenvalue": -2.7470326817973568e-15
+      },
+      {
+        "seed": 3,
+        "lam": 2.0,
+        "C": 100.0,
+        "test_accuracy": 0.4,
+        "train_accuracy": 0.8571428571428571,
+        "mean_entropy": 0.34321134054222713,
+        "offdiag_mean": 0.2923239176290813,
+        "offdiag_std": 0.22174528456665538,
+        "alignment": 0.05729805809427153,
+        "min_eigenvalue": -2.787726075050083e-15
+      },
+      {
+        "seed": 4,
+        "lam": 0.0,
+        "C": 100.0,
+        "test_accuracy": 0.7666666666666667,
+        "train_accuracy": 0.9,
+        "mean_entropy": 2.1088950777502382e-15,
+        "offdiag_mean": 0.40712014324924367,
+        "offdiag_std": 0.27805659446848563,
+        "alignment": 0.06827804282052684,
+        "min_eigenvalue": -3.959043187737254e-15
+      },
+      {
+        "seed": 4,
+        "lam": 0.25,
+        "C": 1.0,
+        "test_accuracy": 0.8666666666666667,
+        "train_accuracy": 0.9428571428571428,
+        "mean_entropy": 0.3875287340306178,
+        "offdiag_mean": 0.28656528387758234,
+        "offdiag_std": 0.24285985501867383,
+        "alignment": 0.21279912444935015,
+        "min_eigenvalue": -2.103623194622115e-15
+      },
+      {
+        "seed": 4,
+        "lam": 0.5,
+        "C": 10.0,
+        "test_accuracy": 0.9,
+        "train_accuracy": 0.9285714285714286,
+        "mean_entropy": 0.3721848925608363,
+        "offdiag_mean": 0.29474815032858204,
+        "offdiag_std": 0.24362755728043106,
+        "alignment": 0.17547222216625646,
+        "min_eigenvalue": -2.6814711226046925e-15
+      },
+      {
+        "seed": 4,
+        "lam": 1.0,
+        "C": 1.0,
+        "test_accuracy": 0.7,
+        "train_accuracy": 0.7857142857142857,
+        "mean_entropy": 0.3807681563696636,
+        "offdiag_mean": 0.3021539840236627,
+        "offdiag_std": 0.23414017208217824,
+        "alignment": 0.09377313348980611,
+        "min_eigenvalue": -2.9400569505106108e-15
+      },
+      {
+        "seed": 4,
+        "lam": 2.0,
+        "C": 10.0,
+        "test_accuracy": 0.7666666666666667,
+        "train_accuracy": 0.8571428571428571,
+        "mean_entropy": 0.3505086423378597,
+        "offdiag_mean": 0.2998785303522693,
+        "offdiag_std": 0.22219155662403672,
+        "alignment": 0.057538249734029774,
+        "min_eigenvalue": -3.187845997835649e-15
+      },
+      {
+        "seed": 5,
+        "lam": 0.0,
+        "C": 10.0,
+        "test_accuracy": 0.5333333333333333,
+        "train_accuracy": 0.8142857142857143,
+        "mean_entropy": 1.7022506199294858e-15,
+        "offdiag_mean": 0.40992984639588687,
+        "offdiag_std": 0.268451617079341,
+        "alignment": 0.03681417184652111,
+        "min_eigenvalue": -2.8375182990066525e-15
+      },
+      {
+        "seed": 5,
+        "lam": 0.25,
+        "C": 1.0,
+        "test_accuracy": 0.7666666666666667,
+        "train_accuracy": 0.9142857142857143,
+        "mean_entropy": 0.4077897055047611,
+        "offdiag_mean": 0.30553231987023194,
+        "offdiag_std": 0.23993940049001772,
+        "alignment": 0.2113240153388687,
+        "min_eigenvalue": -3.4219331645751004e-15
+      },
+      {
+        "seed": 5,
+        "lam": 0.5,
+        "C": 10.0,
+        "test_accuracy": 0.8333333333333334,
+        "train_accuracy": 0.9285714285714286,
+        "mean_entropy": 0.41459571775471704,
+        "offdiag_mean": 0.29501757861961,
+        "offdiag_std": 0.23417435293102845,
+        "alignment": 0.22128932072697152,
+        "min_eigenvalue": -2.0814732656984343e-15
+      },
+      {
+        "seed": 5,
+        "lam": 1.0,
+        "C": 10.0,
+        "test_accuracy": 0.7666666666666667,
+        "train_accuracy": 0.8428571428571429,
+        "mean_entropy": 0.38560514776228644,
+        "offdiag_mean": 0.3032108719018529,
+        "offdiag_std": 0.22414469666683037,
+        "alignment": 0.08825764668139051,
+        "min_eigenvalue": -2.6876430022785706e-15
+      },
+      {
+        "seed": 5,
+        "lam": 2.0,
+        "C": 100.0,
+        "test_accuracy": 0.6333333333333333,
+        "train_accuracy": 0.8142857142857143,
+        "mean_entropy": 0.3682767791267301,
+        "offdiag_mean": 0.27976487827737934,
+        "offdiag_std": 0.21984994539712993,
+        "alignment": 0.06826931653501676,
+        "min_eigenvalue": -2.3535288724796577e-15
+      },
+      {
+        "seed": 6,
+        "lam": 0.0,
+        "C": 100.0,
+        "test_accuracy": 0.6666666666666666,
+        "train_accuracy": 0.8714285714285714,
+        "mean_entropy": 1.8333930141181417e-15,
+        "offdiag_mean": 0.45288587789389617,
+        "offdiag_std": 0.26773995867853095,
+        "alignment": 0.028750532577943706,
+        "min_eigenvalue": -7.092038402662254e-15
+      },
+      {
+        "seed": 6,
+        "lam": 0.25,
+        "C": 1.0,
+        "test_accuracy": 0.9666666666666667,
+        "train_accuracy": 0.9142857142857143,
+        "mean_entropy": 0.40155319739414513,
+        "offdiag_mean": 0.2960937412770226,
+        "offdiag_std": 0.2532604157015427,
+        "alignment": 0.18934425432079252,
+        "min_eigenvalue": -2.4457912473690187e-15
+      },
+      {
+        "seed": 6,
+        "lam": 0.5,
+        "C": 1.0,
+        "test_accuracy": 0.9,
+        "train_accuracy": 0.8571428571428571,
+        "mean_entropy": 0.35316402867061697,
+        "offdiag_mean": 0.31964329300433475,
+        "offdiag_std": 0.2519413095489147,
+        "alignment": 0.1519268138622842,
+        "min_eigenvalue": -2.113678996656621e-15
+      },
+      {
+        "seed": 6,
+        "lam": 1.0,
+        "C": 1.0,
+        "test_accuracy": 0.6,
+        "train_accuracy": 0.7571428571428571,
+        "mean_entropy": 0.34935059682850345,
+        "offdiag_mean": 0.29328016245873073,
+        "offdiag_std": 0.23632265447143688,
+        "alignment": 0.0930225247783969,
+        "min_eigenvalue": -1.9824829379176353e-15
+      },
+      {
+        "seed": 6,
+        "lam": 2.0,
+        "C": 100.0,
+        "test_accuracy": 0.7,
+        "train_accuracy": 0.8428571428571429,
+        "mean_entropy": 0.3794507632854348,
+        "offdiag_mean": 0.2880338018699566,
+        "offdiag_std": 0.2257603590973342,
+        "alignment": 0.07832806035722048,
+        "min_eigenvalue": -2.5377307503513793e-15
+      }
+    ]
+  },
+  "scale_sweep": {
+    "aggregate": {
+      "0.25": {
+        "acc_zz": {
+          "mean": 0.9333333333333333,
+          "std_ddof1": 0.04969039949999532
+        },
+        "acc_noent": {
+          "mean": 0.8800000000000001,
+          "std_ddof1": 0.04499657051403685
+        },
+        "acc_rbf": {
+          "mean": 0.9366666666666668,
+          "std_ddof1": 0.050796130891833144
+        },
+        "mean_entropy_zz": {
+          "mean": 0.1785130179943173,
+          "std_ddof1": 0.030370085858063212
+        },
+        "n_seeds": 10
+      },
+      "0.5": {
+        "acc_zz": {
+          "mean": 0.9133333333333333,
+          "std_ddof1": 0.06126243889817875
+        },
+        "acc_noent": {
+          "mean": 0.9366666666666668,
+          "std_ddof1": 0.04830458915396478
+        },
+        "acc_rbf": {
+          "mean": 0.9366666666666668,
+          "std_ddof1": 0.050796130891833144
+        },
+        "mean_entropy_zz": {
+          "mean": 0.1379786540492047,
+          "std_ddof1": 0.017997646341689162
+        },
+        "n_seeds": 10
+      },
+      "1.0": {
+        "acc_zz": {
+          "mean": 0.69,
+          "std_ddof1": 0.056764621219754695
+        },
+        "acc_noent": {
+          "mean": 0.7066666666666668,
+          "std_ddof1": 0.10280029783307004
+        },
+        "acc_rbf": {
+          "mean": 0.9366666666666668,
+          "std_ddof1": 0.050796130891833144
+        },
+        "mean_entropy_zz": {
+          "mean": 0.36255152945460306,
+          "std_ddof1": 0.020658097372544384
+        },
+        "n_seeds": 10
+      },
+      "2.0": {
+        "acc_zz": {
+          "mean": 0.5,
+          "std_ddof1": 0.10886621079036343
+        },
+        "acc_noent": {
+          "mean": 0.52,
+          "std_ddof1": 0.09054021683317048
+        },
+        "acc_rbf": {
+          "mean": 0.9366666666666668,
+          "std_ddof1": 0.050796130891833144
+        },
+        "mean_entropy_zz": {
+          "mean": 0.27802925051356264,
+          "std_ddof1": 0.029544778583498667
+        },
+        "n_seeds": 10
+      }
+    },
+    "rows": [
+      {
+        "seed": 7,
+        "scale": 0.25,
+        "acc_zz": 0.8666666666666667,
+        "acc_noent": 0.8333333333333334,
+        "acc_rbf": 0.9,
+        "mean_entropy_zz": 0.20988404566004554
+      },
+      {
+        "seed": 7,
+        "scale": 0.5,
+        "acc_zz": 0.9,
+        "acc_noent": 0.8666666666666667,
+        "acc_rbf": 0.9,
+        "mean_entropy_zz": 0.15653656990779655
+      },
+      {
+        "seed": 7,
+        "scale": 1.0,
+        "acc_zz": 0.6666666666666666,
+        "acc_noent": 0.7333333333333333,
+        "acc_rbf": 0.9,
+        "mean_entropy_zz": 0.35857581173023584
+      },
+      {
+        "seed": 7,
+        "scale": 2.0,
+        "acc_zz": 0.4666666666666667,
+        "acc_noent": 0.5,
+        "acc_rbf": 0.9,
+        "mean_entropy_zz": 0.2926321853578533
+      },
+      {
+        "seed": 42,
+        "scale": 0.25,
+        "acc_zz": 0.8666666666666667,
+        "acc_noent": 0.8333333333333334,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.24868372573339229
+      },
+      {
+        "seed": 42,
+        "scale": 0.5,
+        "acc_zz": 0.8333333333333334,
+        "acc_noent": 0.9666666666666667,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.15956545778608733
+      },
+      {
+        "seed": 42,
+        "scale": 1.0,
+        "acc_zz": 0.6333333333333333,
+        "acc_noent": 0.7,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.40490156433032704
+      },
+      {
+        "seed": 42,
+        "scale": 2.0,
+        "acc_zz": 0.7333333333333333,
+        "acc_noent": 0.6,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.3040939002261792
+      },
+      {
+        "seed": 123,
+        "scale": 0.25,
+        "acc_zz": 0.9,
+        "acc_noent": 0.8333333333333334,
+        "acc_rbf": 0.9,
+        "mean_entropy_zz": 0.15013515513753137
+      },
+      {
+        "seed": 123,
+        "scale": 0.5,
+        "acc_zz": 0.9,
+        "acc_noent": 0.9,
+        "acc_rbf": 0.9,
+        "mean_entropy_zz": 0.1624405518544043
+      },
+      {
+        "seed": 123,
+        "scale": 1.0,
+        "acc_zz": 0.7333333333333333,
+        "acc_noent": 0.5333333333333333,
+        "acc_rbf": 0.9,
+        "mean_entropy_zz": 0.3457095917358234
+      },
+      {
+        "seed": 123,
+        "scale": 2.0,
+        "acc_zz": 0.4666666666666667,
+        "acc_noent": 0.5333333333333333,
+        "acc_rbf": 0.9,
+        "mean_entropy_zz": 0.2880738769923662
+      },
+      {
+        "seed": 0,
+        "scale": 0.25,
+        "acc_zz": 1.0,
+        "acc_noent": 0.9666666666666667,
+        "acc_rbf": 1.0,
+        "mean_entropy_zz": 0.18472055003099913
+      },
+      {
+        "seed": 0,
+        "scale": 0.5,
+        "acc_zz": 0.9666666666666667,
+        "acc_noent": 1.0,
+        "acc_rbf": 1.0,
+        "mean_entropy_zz": 0.13293493949741614
+      },
+      {
+        "seed": 0,
+        "scale": 1.0,
+        "acc_zz": 0.7666666666666667,
+        "acc_noent": 0.8,
+        "acc_rbf": 1.0,
+        "mean_entropy_zz": 0.3455093556973439
+      },
+      {
+        "seed": 0,
+        "scale": 2.0,
+        "acc_zz": 0.5333333333333333,
+        "acc_noent": 0.43333333333333335,
+        "acc_rbf": 1.0,
+        "mean_entropy_zz": 0.2694170522188064
+      },
+      {
+        "seed": 1,
+        "scale": 0.25,
+        "acc_zz": 0.9333333333333333,
+        "acc_noent": 0.9,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.1595758844311463
+      },
+      {
+        "seed": 1,
+        "scale": 0.5,
+        "acc_zz": 0.8333333333333334,
+        "acc_noent": 0.9666666666666667,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.1233599430141685
+      },
+      {
+        "seed": 1,
+        "scale": 1.0,
+        "acc_zz": 0.7,
+        "acc_noent": 0.7333333333333333,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.35807623372846065
+      },
+      {
+        "seed": 1,
+        "scale": 2.0,
+        "acc_zz": 0.4,
+        "acc_noent": 0.5,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.21266418866909614
+      },
+      {
+        "seed": 2,
+        "scale": 0.25,
+        "acc_zz": 0.9666666666666667,
+        "acc_noent": 0.8666666666666667,
+        "acc_rbf": 0.9333333333333333,
+        "mean_entropy_zz": 0.16588373012069765
+      },
+      {
+        "seed": 2,
+        "scale": 0.5,
+        "acc_zz": 1.0,
+        "acc_noent": 0.9666666666666667,
+        "acc_rbf": 0.9333333333333333,
+        "mean_entropy_zz": 0.13386307730348024
+      },
+      {
+        "seed": 2,
+        "scale": 1.0,
+        "acc_zz": 0.7,
+        "acc_noent": 0.8333333333333334,
+        "acc_rbf": 0.9333333333333333,
+        "mean_entropy_zz": 0.35015639424577144
+      },
+      {
+        "seed": 2,
+        "scale": 2.0,
+        "acc_zz": 0.4,
+        "acc_noent": 0.4,
+        "acc_rbf": 0.9333333333333333,
+        "mean_entropy_zz": 0.3093108125721693
+      },
+      {
+        "seed": 3,
+        "scale": 0.25,
+        "acc_zz": 0.9,
+        "acc_noent": 0.8666666666666667,
+        "acc_rbf": 0.8666666666666667,
+        "mean_entropy_zz": 0.17563510387729553
+      },
+      {
+        "seed": 3,
+        "scale": 0.5,
+        "acc_zz": 0.8666666666666667,
+        "acc_noent": 0.9,
+        "acc_rbf": 0.8666666666666667,
+        "mean_entropy_zz": 0.12552356040720486
+      },
+      {
+        "seed": 3,
+        "scale": 1.0,
+        "acc_zz": 0.6333333333333333,
+        "acc_noent": 0.7666666666666667,
+        "acc_rbf": 0.8666666666666667,
+        "mean_entropy_zz": 0.34686244211761474
+      },
+      {
+        "seed": 3,
+        "scale": 2.0,
+        "acc_zz": 0.4,
+        "acc_noent": 0.4666666666666667,
+        "acc_rbf": 0.8666666666666667,
+        "mean_entropy_zz": 0.24255447217154252
+      },
+      {
+        "seed": 4,
+        "scale": 0.25,
+        "acc_zz": 0.9333333333333333,
+        "acc_noent": 0.9,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.1622291084039831
+      },
+      {
+        "seed": 4,
+        "scale": 0.5,
+        "acc_zz": 0.9,
+        "acc_noent": 0.9,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.15196119537109387
+      },
+      {
+        "seed": 4,
+        "scale": 1.0,
+        "acc_zz": 0.7,
+        "acc_noent": 0.7666666666666667,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.3807681563696636
+      },
+      {
+        "seed": 4,
+        "scale": 2.0,
+        "acc_zz": 0.5,
+        "acc_noent": 0.6,
+        "acc_rbf": 0.9666666666666667,
+        "mean_entropy_zz": 0.28666381486914744
+      },
+      {
+        "seed": 5,
+        "scale": 0.25,
+        "acc_zz": 0.9666666666666667,
+        "acc_noent": 0.8666666666666667,
+        "acc_rbf": 0.8666666666666667,
+        "mean_entropy_zz": 0.15101199315749855
+      },
+      {
+        "seed": 5,
+        "scale": 0.5,
+        "acc_zz": 0.9333333333333333,
+        "acc_noent": 0.9,
+        "acc_rbf": 0.8666666666666667,
+        "mean_entropy_zz": 0.11796769117820345
+      },
+      {
+        "seed": 5,
+        "scale": 1.0,
+        "acc_zz": 0.7666666666666667,
+        "acc_noent": 0.5333333333333333,
+        "acc_rbf": 0.8666666666666667,
+        "mean_entropy_zz": 0.38560514776228644
+      },
+      {
+        "seed": 5,
+        "scale": 2.0,
+        "acc_zz": 0.4666666666666667,
+        "acc_noent": 0.4666666666666667,
+        "acc_rbf": 0.8666666666666667,
+        "mean_entropy_zz": 0.28376275713458854
+      },
+      {
+        "seed": 6,
+        "scale": 0.25,
+        "acc_zz": 1.0,
+        "acc_noent": 0.9333333333333333,
+        "acc_rbf": 1.0,
+        "mean_entropy_zz": 0.1773708833905835
+      },
+      {
+        "seed": 6,
+        "scale": 0.5,
+        "acc_zz": 1.0,
+        "acc_noent": 1.0,
+        "acc_rbf": 1.0,
+        "mean_entropy_zz": 0.11563355417219169
+      },
+      {
+        "seed": 6,
+        "scale": 1.0,
+        "acc_zz": 0.6,
+        "acc_noent": 0.6666666666666666,
+        "acc_rbf": 1.0,
+        "mean_entropy_zz": 0.34935059682850345
+      },
+      {
+        "seed": 6,
+        "scale": 2.0,
+        "acc_zz": 0.6333333333333333,
+        "acc_noent": 0.7,
+        "acc_rbf": 1.0,
+        "mean_entropy_zz": 0.29111944492387737
+      }
+    ]
+  },
+  "shot_kernel": {
+    "n_train": 30,
+    "aggregate": {
+      "QSVC (ZZ entanglement)": {
+        "256": {
+          "kernel_rmse": {
+            "mean": 0.02448846923398542,
+            "std_ddof1": 0.0006234401335544917
+          },
+          "expected_rmse": {
+            "mean": 0.024623162627543112,
+            "std_ddof1": 0.00047214630697239336
+          },
+          "kernel_max_abs_err": {
+            "mean": 0.10071140076268467,
+            "std_ddof1": 0.008180974512646908
+          },
+          "kernel_bias": {
+            "mean": 0.00012165311305302692,
+            "std_ddof1": 0.0007451725430492242
+          },
+          "min_eig_raw": {
+            "mean": -0.16826535897009853,
+            "std_ddof1": 0.014087858127337602
+          },
+          "n_negative_eig": {
+            "mean": 8.5,
+            "std_ddof1": 0.8498365855987975
+          },
+          "acc_exact": {
+            "mean": 0.6866666666666666,
+            "std_ddof1": 0.08043093809268383
+          },
+          "acc_shots_clip": {
+            "mean": 0.6833333333333333,
+            "std_ddof1": 0.06334307917217435
+          },
+          "acc_shots_raw_unclipped": {
+            "mean": 0.6933333333333332,
+            "std_ddof1": 0.06440611887195308
+          },
+          "pred_agreement_with_exact": {
+            "mean": 0.9366666666666668,
+            "std_ddof1": 0.09222891541976505
+          },
+          "n_seeds": 10
+        },
+        "1024": {
+          "kernel_rmse": {
+            "mean": 0.012403448001603664,
+            "std_ddof1": 0.00039161097989550336
+          },
+          "expected_rmse": {
+            "mean": 0.012311581313771556,
+            "std_ddof1": 0.00023607315348619668
+          },
+          "kernel_max_abs_err": {
+            "mean": 0.049933653337792226,
+            "std_ddof1": 0.003594542028852812
+          },
+          "kernel_bias": {
+            "mean": -2.7424394009119934e-05,
+            "std_ddof1": 0.00042970073519007715
+          },
+          "min_eig_raw": {
+            "mean": -0.08361228147342038,
+            "std_ddof1": 0.010972329237526997
+          },
+          "n_negative_eig": {
+            "mean": 7.5,
+            "std_ddof1": 0.7071067811865476
+          },
+          "acc_exact": {
+            "mean": 0.6866666666666666,
+            "std_ddof1": 0.08043093809268383
+          },
+          "acc_shots_clip": {
+            "mean": 0.69,
+            "std_ddof1": 0.07706018170844314
+          },
+          "acc_shots_raw_unclipped": {
+            "mean": 0.6866666666666666,
+            "std_ddof1": 0.09711899281516516
+          },
+          "pred_agreement_with_exact": {
+            "mean": 0.9633333333333335,
+            "std_ddof1": 0.06176418715416574
+          },
+          "n_seeds": 10
+        },
+        "4096": {
+          "kernel_rmse": {
+            "mean": 0.006115885886687251,
+            "std_ddof1": 0.00016716223435874958
+          },
+          "expected_rmse": {
+            "mean": 0.006155790656885778,
+            "std_ddof1": 0.00011803657674309834
+          },
+          "kernel_max_abs_err": {
+            "mean": 0.02408662645159293,
+            "std_ddof1": 0.002319067183459045
+          },
+          "kernel_bias": {
+            "mean": -1.797601388906347e-05,
+            "std_ddof1": 0.00018980196697194796
+          },
+          "min_eig_raw": {
+            "mean": -0.039560022908654555,
+            "std_ddof1": 0.005918386863323524
+          },
+          "n_negative_eig": {
+            "mean": 7.2,
+            "std_ddof1": 0.7888106377466155
+          },
+          "acc_exact": {
+            "mean": 0.6866666666666666,
+            "std_ddof1": 0.08043093809268383
+          },
+          "acc_shots_clip": {
+            "mean": 0.7,
+            "std_ddof1": 0.08164965809277262
+          },
+          "acc_shots_raw_unclipped": {
+            "mean": 0.6866666666666666,
+            "std_ddof1": 0.0958393717904348
+          },
+          "pred_agreement_with_exact": {
+            "mean": 0.9733333333333334,
+            "std_ddof1": 0.053977590228849404
+          },
+          "n_seeds": 10
+        }
+      },
+      "QSVC (no entanglement)": {
+        "256": {
+          "kernel_rmse": {
+            "mean": 0.02506817771758263,
+            "std_ddof1": 0.0011289194907735923
+          },
+          "expected_rmse": {
+            "mean": 0.02490941166229694,
+            "std_ddof1": 0.0008637723610172542
+          },
+          "kernel_max_abs_err": {
+            "mean": 0.10582944303910709,
+            "std_ddof1": 0.01073667902916311
+          },
+          "kernel_bias": {
+            "mean": -0.00020958983491880498,
+            "std_ddof1": 0.00048368244581132994
+          },
+          "min_eig_raw": {
+            "mean": -0.19266604430477802,
+            "std_ddof1": 0.034057714606447374
+          },
+          "n_negative_eig": {
+            "mean": 9.3,
+            "std_ddof1": 0.6749485577105528
+          },
+          "acc_exact": {
+            "mean": 0.6733333333333332,
+            "std_ddof1": 0.08861067572167505
+          },
+          "acc_shots_clip": {
+            "mean": 0.66,
+            "std_ddof1": 0.09787873575797884
+          },
+          "acc_shots_raw_unclipped": {
+            "mean": 0.63,
+            "std_ddof1": 0.06564024661218637
+          },
+          "pred_agreement_with_exact": {
+            "mean": 0.8733333333333334,
+            "std_ddof1": 0.10036968702787748
+          },
+          "n_seeds": 10
+        },
+        "1024": {
+          "kernel_rmse": {
+            "mean": 0.0124406752023894,
+            "std_ddof1": 0.0004781498259282445
+          },
+          "expected_rmse": {
+            "mean": 0.01245470583114847,
+            "std_ddof1": 0.0004318861805086271
+          },
+          "kernel_max_abs_err": {
+            "mean": 0.05123481505723604,
+            "std_ddof1": 0.006835619471668757
+          },
+          "kernel_bias": {
+            "mean": -0.00013449935116174283,
+            "std_ddof1": 0.0004084384291510215
+          },
+          "min_eig_raw": {
+            "mean": -0.09154417386636392,
+            "std_ddof1": 0.010512649019139715
+          },
+          "n_negative_eig": {
+            "mean": 8.7,
+            "std_ddof1": 0.4830458915396479
+          },
+          "acc_exact": {
+            "mean": 0.6733333333333332,
+            "std_ddof1": 0.08861067572167505
+          },
+          "acc_shots_clip": {
+            "mean": 0.6766666666666665,
+            "std_ddof1": 0.11227171625839226
+          },
+          "acc_shots_raw_unclipped": {
+            "mean": 0.6533333333333332,
+            "std_ddof1": 0.07062332703142533
+          },
+          "pred_agreement_with_exact": {
+            "mean": 0.9099999999999999,
+            "std_ddof1": 0.07036062310661138
+          },
+          "n_seeds": 10
+        },
+        "4096": {
+          "kernel_rmse": {
+            "mean": 0.006115789160983579,
+            "std_ddof1": 0.0002100399574656973
+          },
+          "expected_rmse": {
+            "mean": 0.006227352915574235,
+            "std_ddof1": 0.00021594309025431356
+          },
+          "kernel_max_abs_err": {
+            "mean": 0.024606223751011194,
+            "std_ddof1": 0.002152547231597254
+          },
+          "kernel_bias": {
+            "mean": -9.485753442445471e-05,
+            "std_ddof1": 0.00018142762708685706
+          },
+          "min_eig_raw": {
+            "mean": -0.04210952137583758,
+            "std_ddof1": 0.005628207919962061
+          },
+          "n_negative_eig": {
+            "mean": 7.8,
+            "std_ddof1": 0.6324555320336759
+          },
+          "acc_exact": {
+            "mean": 0.6733333333333332,
+            "std_ddof1": 0.08861067572167505
+          },
+          "acc_shots_clip": {
+            "mean": 0.6933333333333334,
+            "std_ddof1": 0.08134668985654724
+          },
+          "acc_shots_raw_unclipped": {
+            "mean": 0.7033333333333334,
+            "std_ddof1": 0.12809140255070756
+          },
+          "pred_agreement_with_exact": {
+            "mean": 0.9400000000000001,
+            "std_ddof1": 0.07665861471404593
+          },
+          "n_seeds": 10
+        }
+      }
+    },
+    "rows": [
+      {
+        "seed": 7,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02484753970156883,
+        "kernel_max_abs_err": 0.0979302258428999,
+        "kernel_bias": -0.00031656820772852317,
+        "expected_rmse": 0.024890641093656705,
+        "min_eig_raw": -0.1933442026233202,
+        "n_negative_eig": 11,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 7,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012755337635551756,
+        "kernel_max_abs_err": 0.06714220124061743,
+        "kernel_bias": -0.0003838792952991447,
+        "expected_rmse": 0.012445320546828353,
+        "min_eig_raw": -0.09160242631906503,
+        "n_negative_eig": 9,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 7,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.005947262320958183,
+        "kernel_max_abs_err": 0.025934978707148004,
+        "kernel_bias": -0.00022980862969180008,
+        "expected_rmse": 0.006222660273414176,
+        "min_eig_raw": -0.03975161731497423,
+        "n_negative_eig": 8,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.7333333333333333,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 7,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.0236671237263843,
+        "kernel_max_abs_err": 0.10852174383500623,
+        "kernel_bias": 0.0003530222347659115,
+        "expected_rmse": 0.02436191950929328,
+        "min_eig_raw": -0.15604098856617,
+        "n_negative_eig": 8,
+        "acc_exact": 0.8,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.7666666666666667,
+        "pred_agreement_with_exact": 0.9333333333333333
+      },
+      {
+        "seed": 7,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.011964312532054516,
+        "kernel_max_abs_err": 0.04600698510167256,
+        "kernel_bias": -0.000557884368341433,
+        "expected_rmse": 0.01218095975464664,
+        "min_eig_raw": -0.0756452247401267,
+        "n_negative_eig": 7,
+        "acc_exact": 0.8,
+        "acc_shots_clip": 0.7666666666666667,
+        "acc_shots_raw_unclipped": 0.8,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 7,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006400854711957104,
+        "kernel_max_abs_err": 0.023848380137980962,
+        "kernel_bias": -0.00027857094143465334,
+        "expected_rmse": 0.00609047987732332,
+        "min_eig_raw": -0.05186043004759804,
+        "n_negative_eig": 8,
+        "acc_exact": 0.8,
+        "acc_shots_clip": 0.8,
+        "acc_shots_raw_unclipped": 0.7666666666666667,
+        "pred_agreement_with_exact": 0.9333333333333333
+      },
+      {
+        "seed": 42,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02502723997993441,
+        "kernel_max_abs_err": 0.09309924638075029,
+        "kernel_bias": -0.0010662155519133945,
+        "expected_rmse": 0.025381427100014387,
+        "min_eig_raw": -0.21492698273245112,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6,
+        "acc_shots_raw_unclipped": 0.5666666666666667,
+        "pred_agreement_with_exact": 0.8666666666666667
+      },
+      {
+        "seed": 42,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.013190235011038746,
+        "kernel_max_abs_err": 0.05624027142936827,
+        "kernel_bias": -9.020478213938321e-05,
+        "expected_rmse": 0.012690713550007194,
+        "min_eig_raw": -0.09919129609204563,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.7333333333333333,
+        "pred_agreement_with_exact": 0.8666666666666667
+      },
+      {
+        "seed": 42,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.005824254525728689,
+        "kernel_max_abs_err": 0.022663601047092308,
+        "kernel_bias": 1.6968814258921856e-05,
+        "expected_rmse": 0.006345356775003597,
+        "min_eig_raw": -0.03292606344302355,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.8,
+        "pred_agreement_with_exact": 0.8666666666666667
+      },
+      {
+        "seed": 42,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02478830002583356,
+        "kernel_max_abs_err": 0.0859355396365849,
+        "kernel_bias": -0.0010795093312183574,
+        "expected_rmse": 0.025510246218040003,
+        "min_eig_raw": -0.1779539238478464,
+        "n_negative_eig": 8,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.6666666666666666,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 42,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012748337046049581,
+        "kernel_max_abs_err": 0.05064373918926718,
+        "kernel_bias": 0.00043112802753870474,
+        "expected_rmse": 0.012755123109020002,
+        "min_eig_raw": -0.07864764450225847,
+        "n_negative_eig": 7,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 42,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006103075582215337,
+        "kernel_max_abs_err": 0.02347652999185612,
+        "kernel_bias": 5.802046221384597e-05,
+        "expected_rmse": 0.006377561554510001,
+        "min_eig_raw": -0.04092919941246567,
+        "n_negative_eig": 7,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 123,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.025245135262092065,
+        "kernel_max_abs_err": 0.09462230040825687,
+        "kernel_bias": 0.0002707950520497289,
+        "expected_rmse": 0.025032605532678012,
+        "min_eig_raw": -0.2099708753541379,
+        "n_negative_eig": 9,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.8666666666666667,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 0.7
+      },
+      {
+        "seed": 123,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012452558346468382,
+        "kernel_max_abs_err": 0.0493034920415103,
+        "kernel_bias": -0.0007896304423005534,
+        "expected_rmse": 0.012516302766339006,
+        "min_eig_raw": -0.10338856736277474,
+        "n_negative_eig": 9,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7666666666666667,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 0.8
+      },
+      {
+        "seed": 123,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006046219431444421,
+        "kernel_max_abs_err": 0.021343241129944263,
+        "kernel_bias": -0.0001890720913118529,
+        "expected_rmse": 0.006258151383169503,
+        "min_eig_raw": -0.046327405658410654,
+        "n_negative_eig": 7,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.8,
+        "pred_agreement_with_exact": 0.8333333333333334
+      },
+      {
+        "seed": 123,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.024971634465032998,
+        "kernel_max_abs_err": 0.10754462404900006,
+        "kernel_bias": -0.0003771218304493326,
+        "expected_rmse": 0.024486635086764283,
+        "min_eig_raw": -0.14750924911976787,
+        "n_negative_eig": 9,
+        "acc_exact": 0.8333333333333334,
+        "acc_shots_clip": 0.8,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 0.9
+      },
+      {
+        "seed": 123,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.011937085323921274,
+        "kernel_max_abs_err": 0.05008295455601752,
+        "kernel_bias": -0.00018677490248323087,
+        "expected_rmse": 0.012243317543382141,
+        "min_eig_raw": -0.07466598078733513,
+        "n_negative_eig": 8,
+        "acc_exact": 0.8333333333333334,
+        "acc_shots_clip": 0.8333333333333334,
+        "acc_shots_raw_unclipped": 0.8666666666666667,
+        "pred_agreement_with_exact": 0.9333333333333333
+      },
+      {
+        "seed": 123,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.005819545826550358,
+        "kernel_max_abs_err": 0.020926898038830966,
+        "kernel_bias": 0.00016026340966366175,
+        "expected_rmse": 0.006121658771691071,
+        "min_eig_raw": -0.038705038649961825,
+        "n_negative_eig": 8,
+        "acc_exact": 0.8333333333333334,
+        "acc_shots_clip": 0.8666666666666667,
+        "acc_shots_raw_unclipped": 0.9,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 0,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02679345484468527,
+        "kernel_max_abs_err": 0.1272154662338678,
+        "kernel_bias": -0.0009263278216050784,
+        "expected_rmse": 0.025382426475507213,
+        "min_eig_raw": -0.2578265915145167,
+        "n_negative_eig": 10,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.5666666666666667,
+        "acc_shots_raw_unclipped": 0.5333333333333333,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 0,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012433939452463344,
+        "kernel_max_abs_err": 0.04487151542652279,
+        "kernel_bias": 0.0002494092899768424,
+        "expected_rmse": 0.012691213237753607,
+        "min_eig_raw": -0.08879736773339901,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.5666666666666667,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 0,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006282407522892665,
+        "kernel_max_abs_err": 0.026276787148230785,
+        "kernel_bias": 9.975246617740735e-05,
+        "expected_rmse": 0.006345606618876803,
+        "min_eig_raw": -0.05114524747671,
+        "n_negative_eig": 7,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6333333333333333,
+        "acc_shots_raw_unclipped": 0.6333333333333333,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 0,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.025008551319256028,
+        "kernel_max_abs_err": 0.09927031411884246,
+        "kernel_bias": -0.00019303809521354232,
+        "expected_rmse": 0.024765753376751614,
+        "min_eig_raw": -0.17289221453259004,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 0,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012869164500869393,
+        "kernel_max_abs_err": 0.04428779769818075,
+        "kernel_bias": 4.199898105764409e-05,
+        "expected_rmse": 0.012382876688375807,
+        "min_eig_raw": -0.1036363280772714,
+        "n_negative_eig": 7,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 0,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.0063169092802317075,
+        "kernel_max_abs_err": 0.027286049655376288,
+        "kernel_bias": -0.0002191073483915085,
+        "expected_rmse": 0.0061914383441879035,
+        "min_eig_raw": -0.04415600072745288,
+        "n_negative_eig": 6,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02345964459221862,
+        "kernel_max_abs_err": 0.10881080034102275,
+        "kernel_bias": 0.00024115121026547189,
+        "expected_rmse": 0.024244579788559303,
+        "min_eig_raw": -0.16849862600156315,
+        "n_negative_eig": 9,
+        "acc_exact": 0.5666666666666667,
+        "acc_shots_clip": 0.5666666666666667,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 0.9333333333333333
+      },
+      {
+        "seed": 1,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.01183755452404944,
+        "kernel_max_abs_err": 0.0468486475968104,
+        "kernel_bias": 7.066657043496343e-05,
+        "expected_rmse": 0.012122289894279652,
+        "min_eig_raw": -0.09557961362066873,
+        "n_negative_eig": 8,
+        "acc_exact": 0.5666666666666667,
+        "acc_shots_clip": 0.5666666666666667,
+        "acc_shots_raw_unclipped": 0.5666666666666667,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.00602247404823536,
+        "kernel_max_abs_err": 0.023810774052004546,
+        "kernel_bias": 0.00019770245496886178,
+        "expected_rmse": 0.006061144947139826,
+        "min_eig_raw": -0.04623101194385595,
+        "n_negative_eig": 8,
+        "acc_exact": 0.5666666666666667,
+        "acc_shots_clip": 0.5666666666666667,
+        "acc_shots_raw_unclipped": 0.5666666666666667,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02383980708331875,
+        "kernel_max_abs_err": 0.10885812571165099,
+        "kernel_bias": -8.481600626678696e-05,
+        "expected_rmse": 0.0237764544686993,
+        "min_eig_raw": -0.1588420970240504,
+        "n_negative_eig": 8,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.6666666666666666,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.011923085168013632,
+        "kernel_max_abs_err": 0.05326704805218174,
+        "kernel_bias": 0.0004448450106823656,
+        "expected_rmse": 0.01188822723434965,
+        "min_eig_raw": -0.07509697051140976,
+        "n_negative_eig": 8,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.6666666666666666,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.005966839654314611,
+        "kernel_max_abs_err": 0.0227770750948198,
+        "kernel_bias": -8.854018529221068e-05,
+        "expected_rmse": 0.005944113617174825,
+        "min_eig_raw": -0.030022371843370792,
+        "n_negative_eig": 8,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.6666666666666666,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 2,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.026728414493537363,
+        "kernel_max_abs_err": 0.11078684779604131,
+        "kernel_bias": -8.774889566467815e-05,
+        "expected_rmse": 0.026302133525046564,
+        "min_eig_raw": -0.18721178336415684,
+        "n_negative_eig": 9,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.6333333333333333,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 0.8333333333333334
+      },
+      {
+        "seed": 2,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012924314663369367,
+        "kernel_max_abs_err": 0.04565395912523307,
+        "kernel_bias": -0.0007056867487720226,
+        "expected_rmse": 0.013151066762523282,
+        "min_eig_raw": -0.09759502525881977,
+        "n_negative_eig": 9,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.7333333333333333,
+        "pred_agreement_with_exact": 0.8
+      },
+      {
+        "seed": 2,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006447802078899863,
+        "kernel_max_abs_err": 0.02238566039610923,
+        "kernel_bias": -0.00023768158457710737,
+        "expected_rmse": 0.006575533381261641,
+        "min_eig_raw": -0.04355745047853376,
+        "n_negative_eig": 8,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.7666666666666667,
+        "acc_shots_raw_unclipped": 0.7666666666666667,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 2,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02500804956660699,
+        "kernel_max_abs_err": 0.1064299271929322,
+        "kernel_bias": 0.0016650778530793104,
+        "expected_rmse": 0.024855893351271974,
+        "min_eig_raw": -0.1668028688517404,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6333333333333333,
+        "acc_shots_raw_unclipped": 0.7333333333333333,
+        "pred_agreement_with_exact": 0.7
+      },
+      {
+        "seed": 2,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.01286477574937944,
+        "kernel_max_abs_err": 0.05385749274504936,
+        "kernel_bias": 5.237040251433859e-05,
+        "expected_rmse": 0.012427946675635987,
+        "min_eig_raw": -0.10130666963048414,
+        "n_negative_eig": 7,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6,
+        "acc_shots_raw_unclipped": 0.5333333333333333,
+        "pred_agreement_with_exact": 0.8
+      },
+      {
+        "seed": 2,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006090333563740452,
+        "kernel_max_abs_err": 0.024515195020197278,
+        "kernel_bias": 0.00016561303139851937,
+        "expected_rmse": 0.0062139733378179934,
+        "min_eig_raw": -0.037220072658730924,
+        "n_negative_eig": 7,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.5666666666666667,
+        "pred_agreement_with_exact": 0.8333333333333334
+      },
+      {
+        "seed": 3,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02498136672525775,
+        "kernel_max_abs_err": 0.09540782509033552,
+        "kernel_bias": -0.0004897881181852681,
+        "expected_rmse": 0.025348762498800786,
+        "min_eig_raw": -0.21047641948825324,
+        "n_negative_eig": 9,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 0.9
+      },
+      {
+        "seed": 3,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.01233802395012868,
+        "kernel_max_abs_err": 0.05539862423484748,
+        "kernel_bias": -9.199062524741494e-05,
+        "expected_rmse": 0.012674381249400393,
+        "min_eig_raw": -0.08647363904587965,
+        "n_negative_eig": 8,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.6333333333333333,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 0.9
+      },
+      {
+        "seed": 3,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.0062274753018180425,
+        "kernel_max_abs_err": 0.02828460896653351,
+        "kernel_bias": -2.2610549329335843e-05,
+        "expected_rmse": 0.0063371906247001964,
+        "min_eig_raw": -0.04642076432182881,
+        "n_negative_eig": 7,
+        "acc_exact": 0.7333333333333333,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 3,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.0253583434630428,
+        "kernel_max_abs_err": 0.08784674034419948,
+        "kernel_bias": 0.0007627937955430608,
+        "expected_rmse": 0.02440502486728546,
+        "min_eig_raw": -0.18286859835952804,
+        "n_negative_eig": 7,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 3,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012705542590650737,
+        "kernel_max_abs_err": 0.04702196469713488,
+        "kernel_bias": -0.0007831542976772783,
+        "expected_rmse": 0.01220251243364273,
+        "min_eig_raw": -0.07654707156056284,
+        "n_negative_eig": 7,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 3,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006051555764078574,
+        "kernel_max_abs_err": 0.02469215863106644,
+        "kernel_bias": 5.975155507695906e-05,
+        "expected_rmse": 0.006101256216821365,
+        "min_eig_raw": -0.035120082569491846,
+        "n_negative_eig": 8,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.6666666666666666,
+        "acc_shots_raw_unclipped": 0.6666666666666666,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 4,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02337113374658383,
+        "kernel_max_abs_err": 0.11225369655766126,
+        "kernel_bias": 0.00018424489795459568,
+        "expected_rmse": 0.023005737386208407,
+        "min_eig_raw": -0.13499724909708372,
+        "n_negative_eig": 9,
+        "acc_exact": 0.5666666666666667,
+        "acc_shots_clip": 0.5666666666666667,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 0.7333333333333333
+      },
+      {
+        "seed": 4,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.01180972997886781,
+        "kernel_max_abs_err": 0.047080559116362,
+        "kernel_bias": 0.00015389973552521716,
+        "expected_rmse": 0.011502868693104204,
+        "min_eig_raw": -0.06848873110730665,
+        "n_negative_eig": 8,
+        "acc_exact": 0.5666666666666667,
+        "acc_shots_clip": 0.5333333333333333,
+        "acc_shots_raw_unclipped": 0.5333333333333333,
+        "pred_agreement_with_exact": 0.9
+      },
+      {
+        "seed": 4,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 100.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.005885888994246026,
+        "kernel_max_abs_err": 0.02601331955923164,
+        "kernel_bias": 2.8519041669284955e-05,
+        "expected_rmse": 0.005751434346552102,
+        "min_eig_raw": -0.03751802635943477,
+        "n_negative_eig": 8,
+        "acc_exact": 0.5666666666666667,
+        "acc_shots_clip": 0.5666666666666667,
+        "acc_shots_raw_unclipped": 0.5,
+        "pred_agreement_with_exact": 0.8
+      },
+      {
+        "seed": 4,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.023725008433277236,
+        "kernel_max_abs_err": 0.10260002915605326,
+        "kernel_bias": -0.0001906847894089915,
+        "expected_rmse": 0.024612437077341846,
+        "min_eig_raw": -0.16019064574838984,
+        "n_negative_eig": 9,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 4,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012253454999791401,
+        "kernel_max_abs_err": 0.053563257469894765,
+        "kernel_bias": 0.0005337369973141724,
+        "expected_rmse": 0.012306218538670923,
+        "min_eig_raw": -0.07631311428882967,
+        "n_negative_eig": 7,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 4,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.0061199041975426235,
+        "kernel_max_abs_err": 0.023657364644518508,
+        "kernel_bias": 0.00018187104568987854,
+        "expected_rmse": 0.006153109269335461,
+        "min_eig_raw": -0.03525035654026611,
+        "n_negative_eig": 7,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 5,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.02541093906175175,
+        "kernel_max_abs_err": 0.10551056819468452,
+        "kernel_bias": -7.962607078253545e-05,
+        "expected_rmse": 0.02470199843082163,
+        "min_eig_raw": -0.19045179421277328,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.6333333333333333,
+        "acc_shots_raw_unclipped": 0.6333333333333333,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 5,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.011904204334730105,
+        "kernel_max_abs_err": 0.04770321770749997,
+        "kernel_bias": 0.0004930699037937358,
+        "expected_rmse": 0.012350999215410816,
+        "min_eig_raw": -0.08274448033604946,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.6333333333333333,
+        "acc_shots_raw_unclipped": 0.6333333333333333,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 5,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 1.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006100347170601099,
+        "kernel_max_abs_err": 0.025580306466116087,
+        "kernel_bias": -0.00034514624203959757,
+        "expected_rmse": 0.006175499607705408,
+        "min_eig_raw": -0.03610898578564405,
+        "n_negative_eig": 8,
+        "acc_exact": 0.6666666666666666,
+        "acc_shots_clip": 0.6666666666666666,
+        "acc_shots_raw_unclipped": 0.6333333333333333,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 5,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.024475740711808955,
+        "kernel_max_abs_err": 0.098432509536162,
+        "kernel_bias": 0.000506823750969184,
+        "expected_rmse": 0.025096827726790737,
+        "min_eig_raw": -0.19488075872318328,
+        "n_negative_eig": 10,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 5,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012189426947855185,
+        "kernel_max_abs_err": 0.053467561151452125,
+        "kernel_bias": -7.359644677092884e-05,
+        "expected_rmse": 0.012548413863395369,
+        "min_eig_raw": -0.08648564735238451,
+        "n_negative_eig": 9,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 5,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006226103743401766,
+        "kernel_max_abs_err": 0.028318851312736704,
+        "kernel_bias": -0.0003055990067991775,
+        "expected_rmse": 0.006274206931697684,
+        "min_eig_raw": -0.040771317571880954,
+        "n_negative_eig": 6,
+        "acc_exact": 0.6,
+        "acc_shots_clip": 0.6,
+        "acc_shots_raw_unclipped": 0.6,
+        "pred_agreement_with_exact": 1.0
+      },
+      {
+        "seed": 6,
+        "model": "QSVC (no entanglement)",
+        "shots": 256,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.024816908768196436,
+        "kernel_max_abs_err": 0.11265745354555046,
+        "kernel_bias": 0.0001741851564216311,
+        "expected_rmse": 0.024803804791676366,
+        "min_eig_raw": -0.15895591865952408,
+        "n_negative_eig": 9,
+        "acc_exact": 0.8333333333333334,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.7666666666666667,
+        "pred_agreement_with_exact": 0.8333333333333334
+      },
+      {
+        "seed": 6,
+        "model": "QSVC (no entanglement)",
+        "shots": 1024,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.012760854127226372,
+        "kernel_max_abs_err": 0.052105662653588625,
+        "kernel_bias": -0.0002506471175896683,
+        "expected_rmse": 0.012401902395838183,
+        "min_eig_raw": -0.10158059178763057,
+        "n_negative_eig": 9,
+        "acc_exact": 0.8333333333333334,
+        "acc_shots_clip": 0.9,
+        "acc_shots_raw_unclipped": 0.7333333333333333,
+        "pred_agreement_with_exact": 0.9333333333333333
+      },
+      {
+        "seed": 6,
+        "model": "QSVC (no entanglement)",
+        "shots": 4096,
+        "C": 10.0,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.0063737602150114306,
+        "kernel_max_abs_err": 0.02376896003770157,
+        "kernel_bias": -0.00026719902436932934,
+        "expected_rmse": 0.006200951197919091,
+        "min_eig_raw": -0.041108640975960065,
+        "n_negative_eig": 8,
+        "acc_exact": 0.8333333333333334,
+        "acc_shots_clip": 0.8,
+        "acc_shots_raw_unclipped": 0.9333333333333333,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 6,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 256,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.024042133545292624,
+        "kernel_max_abs_err": 0.10167445404641523,
+        "kernel_bias": -0.00014601645127018656,
+        "expected_rmse": 0.02436043459319262,
+        "min_eig_raw": -0.16467224492771923,
+        "n_negative_eig": 8,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.8,
+        "pred_agreement_with_exact": 0.9
+      },
+      {
+        "seed": 6,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 1024,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.01257929515745148,
+        "kernel_max_abs_err": 0.04713773271707139,
+        "kernel_bias": -0.00017691334392555379,
+        "expected_rmse": 0.01218021729659631,
+        "min_eig_raw": -0.08777816328354114,
+        "n_negative_eig": 8,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7333333333333333,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 0.9666666666666667
+      },
+      {
+        "seed": 6,
+        "model": "QSVC (ZZ entanglement)",
+        "shots": 4096,
+        "C": 0.1,
+        "n_pairs_measured": 1335,
+        "kernel_rmse": 0.006063736542839985,
+        "kernel_max_abs_err": 0.02136776198854623,
+        "kernel_bias": 8.65378389840507e-05,
+        "expected_rmse": 0.006090108648298155,
+        "min_eig_raw": -0.04156535906532647,
+        "n_negative_eig": 7,
+        "acc_exact": 0.7,
+        "acc_shots_clip": 0.7,
+        "acc_shots_raw_unclipped": 0.7,
+        "pred_agreement_with_exact": 1.0
+      }
+    ]
+  }
+}
