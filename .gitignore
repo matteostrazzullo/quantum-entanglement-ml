@@ -1,0 +1,38 @@
+# --- Python virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Python caches / build artefacts ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.coverage
+
+# --- IDE configuration ---
+.vscode/
+.idea/
+
+# --- Local environment, secrets, logs, temporary files ---
+.env
+.env.*
+tokens.json
+*.log
+*.tmp
+*.bak
+
+# --- University course materials (not part of the repository) ---
+*.zip
+*.pdf
+
+# --- OS-generated files ---
+Thumbs.db
+.DS_Store
+
+# --- Output of the lightweight run (python run_experiment.py --quick) ---
+results_quick/
+
+# results/ (figures, summary.json, baseline_v1_summary.json) stays tracked:
+# nothing above matches PNG or JSON files inside it.
