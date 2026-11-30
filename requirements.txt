@@ -2,7 +2,7 @@
 #   Python 3.12.10, Windows 11
 # The core stack is pinned to the versions the results were produced with.
 qiskit==1.4.2
-qiskit-aer==0.17.2             # used ONLY by the shot-based kernel experiment (shot_kernel.py)
+qiskit-aer==0.17.0             # used ONLY by the shot-based kernel experiment (shot_kernel.py)
 qiskit-machine-learning==0.8.4
 scikit-learn==1.9.1
 numpy==2.4.6
